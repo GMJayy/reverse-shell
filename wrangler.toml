@@ -1,0 +1,10 @@
+#:schema node_modules/wrangler/config-schema.json
+# Cloudflare Workers config — deploy with: bunx wrangler deploy
+name = "reverse-shell-as-a-service"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat_v2"]
+
+# For Cloudflare Pages with Workers (advanced mode) instead:
+#   put wrangler.toml next to your Pages project and set:
+#   pages_build_output_dir = "public"

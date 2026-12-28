@@ -1,0 +1,24 @@
+{
+  "name": "reverse-shell-as-a-service",
+  "version": "2.0.0",
+  "description": "Reverse Shell as a Service — rewritten in Hono (Bun runtime), deployable to Cloudflare Workers/Pages. For authorized penetration testing and security awareness.",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts",
+    "dev:node": "node --experimental-strip-types --watch src/index.ts",
+    "dev:wrangler": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250110.0",
+    "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "bun": ">= 1.1.0"
+  },
+  "license": "MIT"
+}
