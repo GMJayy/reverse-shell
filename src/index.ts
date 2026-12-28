@@ -29,7 +29,7 @@ function autoDetectScript(ip: string, port: string): string {
   const php = render(byId('php-tcp')!.template, ip, port);
 
   return `#!/bin/sh
-# Reverse Shell as a Service (Hono + Bun edition)
+# Reverse Shell as a Service
 # Auto-detects available software on the target and runs an appropriate payload.
 # Listener on your machine:  nc -l ${port}
 
@@ -62,7 +62,7 @@ fi
 // ── Root: panduan 3 tahap (seperti repo asli) ─────────────────────────────
 app.get('/', (c) => {
   return c.text(
-    `Reverse Shell as a Service (Hono + Bun edition)
+    `Reverse Shell as a Service
 
 Hanya untuk penetration testing yang sah, CTF, dan edukasi keamanan
 pada sistem yang Anda miliki atau punya izin.
