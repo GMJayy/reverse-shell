@@ -1,6 +1,6 @@
-# Reverse Shell as a Service — Hono + Bun Edition
+# Reverse Shell as a Service
 
-Rewrite of [lukechilds/reverse-shell](https://github.com/lukechilds/reverse-shell) ke **Hono (TypeScript)** dengan **Bun** sebagai runtime — ringan, super cepat, dan bisa dijalankan di **Cloudflare Workers**, Node.js, Deno, maupun Bun.
+Rewrite of [lukechilds/reverse-shell](https://github.com/lukechilds/reverse-shell) ke **Hono (TypeScript)** dengan **Bun** sebagai runtime ringan, super cepat, dan bisa dijalankan di **Cloudflare Workers**, Node.js, Deno, maupun Bun.
 
 > ⚠️ **Disclaimer**: hanya untuk penetration testing yang sah, CTF, dan edukasi keamanan pada sistem yang Anda miliki atau punya izin tertulis.
 
